@@ -1,0 +1,136 @@
+{
+ "R0": {
+  "median_within_10pct": true,
+  "reading": "REPRODUCED"
+ },
+ "T1": {
+  "D": 6.403467281088258,
+  "U_hz": 15.495196101212526,
+  "band_count": 22,
+  "bootstrap": 20000,
+  "expected_count": 15.596532718911742,
+  "expected_share_p0": 0.38991331797279355,
+  "null_D_mean": -0.3907982682016654,
+  "p_lower": 0.9882505874706264,
+  "p_upper": 0.011799410029498525
+ },
+ "T2": {
+  "ks": 0.39972731572221204,
+  "null_ks_mean": 0.13416337406577858,
+  "p": 4.999750012499375e-05
+ },
+ "T3": {
+  "H": 6.473504645760755,
+  "available": true,
+  "groups": {
+   "bats": {
+    "median_hz": 4.6608935365946635,
+    "n": 6
+   },
+   "birds": {
+    "median_hz": 2.817441801342324,
+    "n": 10
+   },
+   "frogs": {
+    "median_hz": 4.362162162162163,
+    "n": 9
+   },
+   "grasshoppers": {
+    "median_hz": 3.7075035081262007,
+    "n": 8
+   },
+   "land mammals": {
+    "median_hz": 2.0242351554361524,
+    "n": 7
+   }
+  },
+  "p_perm": 0.1616838316168383
+ },
+ "W_seconds": 73.4,
+ "band_hz": [
+  0.5,
+  4.0
+ ],
+ "data_citation": "Amichay, Balasubramanian & Abrams 2026, Zenodo 10.5281/zenodo.19069908 (CC BY 4.0)",
+ "descriptive": {
+  "max_hz": 15.495196101212526,
+  "mean_ln": 1.1140876879916632,
+  "median_hz": 3.3516975519140684,
+  "min_hz": 0.5614597437897969,
+  "sd_ln": 0.8131980241059702,
+  "share_above_4hz": 0.45,
+  "share_below_0p5hz": 0.0,
+  "share_in_band": 0.55
+ },
+ "forecast_grading": {
+  "brier": 0.27666666666666667,
+  "forecasts": {
+   "P1": 0.6,
+   "P10": 0.8,
+   "P11": 0.4,
+   "P12": 0.7,
+   "P2": 0.75,
+   "P3": 0.7,
+   "P4": 0.55,
+   "P5": 0.7,
+   "P6": 0.55,
+   "P7": 0.45,
+   "P8": 0.6,
+   "P9": 0.6
+  },
+  "n_scored": 12,
+  "outcomes": {
+   "P1": true,
+   "P10": false,
+   "P11": true,
+   "P12": false,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P5": false,
+   "P6": false,
+   "P7": false,
+   "P8": true,
+   "P9": true
+  }
+ },
+ "headline": "PREFERRED_TEMPO_BEYOND_WINDOW",
+ "n": 40,
+ "power": {
+  "A1_delta_pref_median2_sd0.5": {
+   "T1": 1.0,
+   "T2": 1.0,
+   "mean_share_in_band": 0.9144125000000001
+  },
+  "A2_authors_fit_mu1.1_sd0.9": {
+   "T1": 0.9075,
+   "T2": 1.0,
+   "mean_share_in_band": 0.620275
+  }
+ },
+ "sensitivity_fixed_U": [
+  {
+   "U_hz": 10.0,
+   "skipped": "below observed maximum"
+  },
+  {
+   "U_hz": 15.0,
+   "skipped": "below observed maximum"
+  },
+  {
+   "U_hz": 20.0,
+   "band_count": 22,
+   "binom_p_upper": 0.016545758778092095,
+   "expected_count": 14.88428073824557,
+   "p0": 0.37210701845613925
+  },
+  {
+   "U_hz": 30.0,
+   "band_count": 22,
+   "binom_p_upper": 0.00669972250100543,
+   "expected_count": 13.877389825785931,
+   "p0": 0.34693474564464827
+  }
+ ],
+ "source": "clicks"
+}

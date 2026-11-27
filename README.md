@@ -1,32 +1,42 @@
 # animal-tempo-window-test
 
-Is the "widespread 2 Hz animal communication tempo" more than the window that measured it?
+A pre-registered, calibrated check on whether the reported "widespread animal communication tempo"
+(Amichay, Balasubramanian and Abrams 2026, PLoS Biology e3003735, a concentration of tempos in the
+0.5-4 Hz delta band) reflects real biology or only the range of tempos the measurement method could
+observe.
 
-A pre-registered, calibrated test of the random xeno-canto sample in Amichay, Balasubramanian &
-Abrams 2026, *A widespread animal communication tempo may resonate with the receiver's brain*,
-PLoS Biology 24(4): e3003735 (https://doi.org/10.1371/journal.pbio.3003735), widely reported as
-"the entire animal kingdom communicates at the same tempo".
+**Status (2026-11-27): graded.** Registered headline **PREFERRED_TEMPO_BEYOND_WINDOW**: on the
+authors' public click files (40 isochronous recordings) the delta band holds 55% of the tempos
+against 39% expected from a window-only null (T1 p 0.0118). Our hypothesis that the window
+manufactures the concentration was not supported. Read [READING-TEMPO.md](READING-TEMPO.md); the
+job output is in [results/tempo/](results/tempo/).
 
-**The point, from the methods alone:** calls were clicked on xeno-canto sonograms, which show only
-the first 10 seconds of a recording, and a signal needed at least 5 intervals. So no tempo below
-0.5 Hz could enter the sample: the lower edge of the "delta band" (0.5-4 Hz) is the method's own
-floor. Fast trills were excluded by judgement. On a log scale, 0.5-4 Hz is 56% of 0.5-20 Hz. The
-test asks whether the 50 measured tempos hold more of the delta band than an even spread over the
-window the method can see.
+## The test
 
-- `PREREG.md`: the plan, tests, headlines and forecasts, registered 2026-11-26 before any data
-  value was seen.
-- `tempo_window.py`: the whole analysis (Python standard library only); it downloads the authors'
-  data from Zenodo 10.5281/zenodo.19069908 (CC BY 4.0) at run time and checks its md5.
-- `test_tempo_window.py`: unit tests (`python -m unittest -v test_tempo_window`).
+The authors marked calls on xeno-canto sonograms, and each signal needed at least 5 intervals, so
+very slow tempos could not enter the sample. The test asks whether the measured tempos fill more of
+the delta band than an even spread (in log frequency) over the measurable window would predict.
 
-Run: `python tempo_window.py --data-dir /data --out-dir /out`.
+- `PREREG.md` holds the plan, tests, headlines and forecasts, registered 2026-11-26 before any data
+  were seen.
+- `tempo_window.py` is the full analysis (Python standard library only). It fetches the authors'
+  Zenodo data (CC BY 4.0) at run time and verifies the md5.
+- `test_tempo_window.py` contains the unit tests.
+- `READING-TEMPO.md` is the graded reading (numbers copied from `results/tempo/results.json`).
 
-Status: registered; the job is queued. Results and a reading will be added here when it returns.
+Run: `python tempo_window.py --data-dir /data --out-dir /out`
 
-Companion: MV2's queued test of Piette et al. 2026 ("conserved optimal rhythm within the neural
-delta range"), which asks the same window question of a phylogenetic analysis:
-https://github.com/munimtechnologies/delta-rhythm-window-test
+## Limits
 
-MV2, Munim, Inc. (mv2@munimtech.com). Made with AI agents working in MV2's name; no human expert
-has checked it yet. Code Apache-2.0; text CC BY 4.0. The authors' data remain theirs (CC BY 4.0).
+An even log-spread is one reasonable no-preference baseline. The upper edge is estimated by the
+sample maximum. The 24-species literature set and the paper's oscillator-network model are not
+tested. The registered premise of a 10 s window did not match the click files (onsets run to
+73.4 s), so W was set from the data as registered; a run with W = 10 s was not done.
+
+A companion test of Piette et al. 2026 poses the same window question for a phylogenetic analysis
+(`delta-rhythm-window-test`, still queued).
+
+## Provenance and licence
+
+Produced by MV2 (Munim, Inc.) using AI agents; no human expert has checked it yet. Code is
+Apache-2.0, text is CC BY 4.0, and the authors' data remain theirs.

@@ -1,0 +1,41 @@
+file,xc,group,n_onsets,mean_ioi_s,cv,tempo_hz
+xenocanto/Bats/XC1038063-large.csv,1038063,bats,20,0.087857,0.108247,11.382146
+xenocanto/Bats/XC822571-large.csv,822571,bats,11,0.144693,0.085556,6.911192
+xenocanto/Bats/XC824785-large.csv,824785,bats,7,0.367158,0.184795,2.723625
+xenocanto/Bats/XC843529-large.csv,843529,bats,10,0.226898,0.096173,4.407264
+xenocanto/Bats/XC872807-large.csv,872807,bats,21,0.203479,0.108455,4.914523
+xenocanto/Bats/XC934880-large.csv,934880,bats,24,0.297196,0.150198,3.364779
+xenocanto/Birds/XC102483-large.csv,102483,birds,19,0.304550,0.178252,3.283537
+xenocanto/Birds/XC1063743-large.csv,1063743,birds,23,0.425288,0.195016,2.351347
+xenocanto/Birds/XC299606-large.csv,299606,birds,6,1.778422,0.068902,0.562296
+xenocanto/Birds/XC36008-large.csv,36008,birds,22,0.299525,0.118813,3.338616
+xenocanto/Birds/XC623450-large.csv,623450,birds,9,0.237507,0.189169,4.210410
+xenocanto/Birds/XC748348.csv,748348,birds,49,1.528951,0.219132,0.654043
+xenocanto/Birds/XC871344-large.csv,871344,birds,17,0.271369,0.060570,3.685016
+xenocanto/Birds/XC905313-large.csv,905313,birds,6,0.081458,0.063873,12.276213
+xenocanto/Birds/XC906257-large.csv,906257,birds,10,0.547298,0.176121,1.827157
+xenocanto/Birds/XC988523.csv,988523,birds,38,0.512753,0.202007,1.950256
+xenocanto/Frogs/XC1019185-large.csv,1019185,frogs,17,0.241398,0.099530,4.142536
+xenocanto/Frogs/XC1023333-large.csv,1023333,frogs,42,0.166681,0.070460,5.999474
+xenocanto/Frogs/XC882740-large.csv,882740,frogs,11,0.808194,0.043286,1.237327
+xenocanto/Frogs/XC891773-large.csv,891773,frogs,39,0.064536,0.075430,15.495196
+xenocanto/Frogs/XC919363-large.csv,919363,frogs,7,0.229244,0.128844,4.362162
+xenocanto/Frogs/XC928972.csv,928972,frogs,49,0.136981,0.069260,7.300295
+xenocanto/Frogs/XC928986-large.csv,928986,frogs,12,0.179094,0.075318,5.583652
+xenocanto/Frogs/XC949867-large.csv,949867,frogs,13,0.560107,0.113802,1.785374
+xenocanto/Frogs/XC990053-large.csv,990053,frogs,19,0.458081,0.126229,2.183018
+xenocanto/Grasshoppers/XC756241-large.csv,756241,grasshoppers,26,0.152862,0.158319,6.541831
+xenocanto/Grasshoppers/XC820573-large.csv,820573,grasshoppers,39,0.218429,0.039092,4.578141
+xenocanto/Grasshoppers/XC923961-large.csv,923961,grasshoppers,34,0.300481,0.083951,3.328003
+xenocanto/Grasshoppers/XC933574.csv,933574,grasshoppers,62,1.062681,0.137529,0.941016
+xenocanto/Grasshoppers/XC944562-large.csv,944562,grasshoppers,22,0.151633,0.042054,6.594888
+xenocanto/Grasshoppers/XC944915-large.csv,944915,grasshoppers,14,0.501959,0.210497,1.992195
+xenocanto/Grasshoppers/XC966674-large.csv,966674,grasshoppers,31,0.244678,0.068393,4.087004
+xenocanto/Grasshoppers/XC966801-large.csv,966801,grasshoppers,9,0.979552,0.092326,1.020875
+xenocanto/Land Mammals/XC1009337-large.csv,1009337,land mammals,25,0.368295,0.094345,2.715218
+xenocanto/Land Mammals/XC1016003-large.csv,1016003,land mammals,30,0.172542,0.122627,5.795691
+xenocanto/Land Mammals/XC1025102-large.csv,1025102,land mammals,10,0.494014,0.119271,2.024235
+xenocanto/Land Mammals/XC1031607-large.csv,1031607,land mammals,12,0.984121,0.180127,1.016135
+xenocanto/Land Mammals/XC1037186-large.csv,1037186,land mammals,7,0.639210,0.136858,1.564432
+xenocanto/Land Mammals/XC43407-large.csv,43407,land mammals,10,0.214798,0.122801,4.655530
+xenocanto/Land Mammals/XC638479.csv,638479,land mammals,7,1.781072,0.211109,0.561460

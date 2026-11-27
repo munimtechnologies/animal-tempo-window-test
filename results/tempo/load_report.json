@@ -1,0 +1,478 @@
+{
+ "W_seconds": 73.4,
+ "allTdata_mat_present": true,
+ "extensions": {
+  ".csv": 50,
+  ".m": 3,
+  ".mat": 1,
+  ".png": 61
+ },
+ "members": [
+  {
+   "name": "xenocanto/allTdata.mat",
+   "size": 3623
+  },
+  {
+   "name": "xenocanto/Bats/XC1016870-large.csv",
+   "size": 782
+  },
+  {
+   "name": "xenocanto/Bats/XC1016870-large.png",
+   "size": 200772
+  },
+  {
+   "name": "xenocanto/Bats/XC1023790-large.csv",
+   "size": 868
+  },
+  {
+   "name": "xenocanto/Bats/XC1023790-large.png",
+   "size": 197332
+  },
+  {
+   "name": "xenocanto/Bats/XC1038063-large.csv",
+   "size": 761
+  },
+  {
+   "name": "xenocanto/Bats/XC1038063-large.png",
+   "size": 127833
+  },
+  {
+   "name": "xenocanto/Bats/XC821717-large.csv",
+   "size": 669
+  },
+  {
+   "name": "xenocanto/Bats/XC821717-large.png",
+   "size": 298100
+  },
+  {
+   "name": "xenocanto/Bats/XC821717-large_clicked.png",
+   "size": 1863444
+  },
+  {
+   "name": "xenocanto/Bats/XC822571-large.csv",
+   "size": 421
+  },
+  {
+   "name": "xenocanto/Bats/XC822571-large.png",
+   "size": 86720
+  },
+  {
+   "name": "xenocanto/Bats/XC822582-large.csv",
+   "size": 1265
+  },
+  {
+   "name": "xenocanto/Bats/XC822582-large.png",
+   "size": 48586
+  },
+  {
+   "name": "xenocanto/Bats/XC822582-large_clicked.png",
+   "size": 321925
+  },
+  {
+   "name": "xenocanto/Bats/XC824785-large.csv",
+   "size": 267
+  },
+  {
+   "name": "xenocanto/Bats/XC824785-large.png",
+   "size": 122673
+  },
+  {
+   "name": "xenocanto/Bats/XC843529-large.csv",
+   "size": 372
+  },
+  {
+   "name": "xenocanto/Bats/XC843529-large.png",
+   "size": 102737
+  },
+  {
+   "name": "xenocanto/Bats/XC843529-large_clicked.png",
+   "size": 606391
+  },
+  {
+   "name": "xenocanto/Bats/XC872807-large.csv",
+   "size": 795
+  },
+  {
+   "name": "xenocanto/Bats/XC872807-large.png",
+   "size": 29352
+  },
+  {
+   "name": "xenocanto/Bats/XC934880-large.csv",
+   "size": 931
+  },
+  {
+   "name": "xenocanto/Bats/XC934880-large.png",
+   "size": 191680
+  },
+  {
+   "name": "xenocanto/Bats/XC934880-large_clicked.png",
+   "size": 970473
+  },
+  {
+   "name": "xenocanto/Birds/XC102483-large.csv",
+   "size": 715
+  },
+  {
+   "name": "xenocanto/Birds/XC102483-large.png",
+   "size": 256495
+  },
+  {
+   "name": "xenocanto/Birds/XC1063743-large.csv",
+   "size": 710
+  },
+  {
+   "name": "xenocanto/Birds/XC1063743-large.png",
+   "size": 184606
+  },
+  {
+   "name": "xenocanto/Birds/XC299606-large.csv",
+   "size": 225
+  },
+  {
+   "name": "xenocanto/Birds/XC299606-large.png",
+   "size": 353199
+  },
+  {
+   "name": "xenocanto/Birds/XC36008-large.csv",
+   "size": 819
+  },
+  {
+   "name": "xenocanto/Birds/XC36008-large.png",
+   "size": 398408
+  },
+  {
+   "name": "xenocanto/Birds/XC623450-large.csv",
+   "size": 340
+  },
+  {
+   "name": "xenocanto/Birds/XC623450-large.png",
+   "size": 175326
+  },
+  {
+   "name": "xenocanto/Birds/XC748348.csv",
+   "size": 1845
+  },
+  {
+   "name": "xenocanto/Birds/XC748348.png",
+   "size": 1059901
+  },
+  {
+   "name": "xenocanto/Birds/XC871344-large.csv",
+   "size": 651
+  },
+  {
+   "name": "xenocanto/Birds/XC871344-large.png",
+   "size": 90076
+  },
+  {
+   "name": "xenocanto/Birds/XC905313-large.csv",
+   "size": 229
+  },
+  {
+   "name": "xenocanto/Birds/XC905313-large.png",
+   "size": 250156
+  },
+  {
+   "name": "xenocanto/Birds/XC906257-large.csv",
+   "size": 375
+  },
+  {
+   "name": "xenocanto/Birds/XC906257-large.png",
+   "size": 303520
+  },
+  {
+   "name": "xenocanto/Birds/XC988523.csv",
+   "size": 1421
+  },
+  {
+   "name": "xenocanto/Birds/XC988523.png",
+   "size": 248702
+  },
+  {
+   "name": "xenocanto/Birds/XC988523_clicked.png",
+   "size": 796877
+  },
+  {
+   "name": "xenocanto/find_freqs.m",
+   "size": 3313
+  },
+  {
+   "name": "xenocanto/Frogs/XC1019185-large.csv",
+   "size": 640
+  },
+  {
+   "name": "xenocanto/Frogs/XC1019185-large.png",
+   "size": 229316
+  },
+  {
+   "name": "xenocanto/Frogs/XC1023333-large.csv",
+   "size": 1596
+  },
+  {
+   "name": "xenocanto/Frogs/XC1023333-large.png",
+   "size": 42597
+  },
+  {
+   "name": "xenocanto/Frogs/XC882740-large.csv",
+   "size": 409
+  },
+  {
+   "name": "xenocanto/Frogs/XC882740-large.png",
+   "size": 263225
+  },
+  {
+   "name": "xenocanto/Frogs/XC891773-large.csv",
+   "size": 1476
+  },
+  {
+   "name": "xenocanto/Frogs/XC891773-large.png",
+   "size": 451722
+  },
+  {
+   "name": "xenocanto/Frogs/XC919363-large.csv",
+   "size": 234
+  },
+  {
+   "name": "xenocanto/Frogs/XC919363-large.png",
+   "size": 245631
+  },
+  {
+   "name": "xenocanto/Frogs/XC928972.csv",
+   "size": 1844
+  },
+  {
+   "name": "xenocanto/Frogs/XC928972.png",
+   "size": 252120
+  },
+  {
+   "name": "xenocanto/Frogs/XC928972_clicked.png",
+   "size": 982944
+  },
+  {
+   "name": "xenocanto/Frogs/XC928986-large.csv",
+   "size": 444
+  },
+  {
+   "name": "xenocanto/Frogs/XC928986-large.png",
+   "size": 233063
+  },
+  {
+   "name": "xenocanto/Frogs/XC949867-large.csv",
+   "size": 490
+  },
+  {
+   "name": "xenocanto/Frogs/XC949867-large.png",
+   "size": 360462
+  },
+  {
+   "name": "xenocanto/Frogs/XC961796.csv",
+   "size": 2113
+  },
+  {
+   "name": "xenocanto/Frogs/XC961796.png",
+   "size": 486928
+  },
+  {
+   "name": "xenocanto/Frogs/XC961796_clicked.png",
+   "size": 643273
+  },
+  {
+   "name": "xenocanto/Frogs/XC990053-large.csv",
+   "size": 726
+  },
+  {
+   "name": "xenocanto/Frogs/XC990053-large.png",
+   "size": 348254
+  },
+  {
+   "name": "xenocanto/get_random_animal.m",
+   "size": 1340
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC756241-large.csv",
+   "size": 980
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC756241-large.png",
+   "size": 283500
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC820573-large.csv",
+   "size": 1465
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC820573-large.png",
+   "size": 100237
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC820573-large_clicked.png",
+   "size": 637386
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC867517-large.csv",
+   "size": 1028
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC867517-large.png",
+   "size": 389903
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC873965-large.csv",
+   "size": 556
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC873965-large.png",
+   "size": 354801
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC923961-large.csv",
+   "size": 1264
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC923961-large.png",
+   "size": 167790
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC933574.csv",
+   "size": 2335
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC933574.png",
+   "size": 845341
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC944562-large.csv",
+   "size": 851
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC944562-large.png",
+   "size": 187298
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC944562-large_clicked.png",
+   "size": 1181251
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC944915-large.csv",
+   "size": 520
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC944915-large.png",
+   "size": 225297
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC966674-large.csv",
+   "size": 1160
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC966674-large.png",
+   "size": 110715
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC966674-large_clicked.png",
+   "size": 359426
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC966801-large.csv",
+   "size": 339
+  },
+  {
+   "name": "xenocanto/Grasshoppers/XC966801-large.png",
+   "size": 61827
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1009337-large.csv",
+   "size": 934
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1009337-large.png",
+   "size": 267928
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1016003-large.csv",
+   "size": 1132
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1016003-large.png",
+   "size": 350899
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1025102-large.csv",
+   "size": 372
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1025102-large.png",
+   "size": 383023
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1025105.csv",
+   "size": 191
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1025105.png",
+   "size": 584611
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1031607-large.csv",
+   "size": 446
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1031607-large.png",
+   "size": 297126
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1037186-large.csv",
+   "size": 262
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1037186-large.png",
+   "size": 317305
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC1037186-large_clicked.png",
+   "size": 842626
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC43407-large.csv",
+   "size": 375
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC43407-large.png",
+   "size": 436185
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC638479.csv",
+   "size": 268
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC638479.png",
+   "size": 308681
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC760171-large.csv",
+   "size": 642
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC760171-large.png",
+   "size": 263574
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC961817.csv",
+   "size": 937
+  },
+  {
+   "name": "xenocanto/Land Mammals/XC961817.png",
+   "size": 492129
+  },
+  {
+   "name": "xenocanto/plot_freqs.m",
+   "size": 1926
+  }
+ ],
+ "n_click_files": 50,
+ "n_click_isochronous": 40,
+ "n_duplicate_ids": 0,
+ "n_members": 115,
+ "source": "clicks",
+ "table_files": []
+}
